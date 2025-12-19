@@ -1,0 +1,15 @@
+{
+  "rates": [
+    {
+      "id": 1,
+      "carrier": "MAERSK",
+      "origin": "Shanghai",
+      "destination": "Rotterdam",
+      "container": "40HC",
+      "rate": 1850,
+      "currency": "USD",
+      "transitTime": "28 Days",
+      "validTill": "2025-01-10"
+    }
+  ]
+}
